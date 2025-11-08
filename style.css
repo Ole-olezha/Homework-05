@@ -26,8 +26,8 @@ b + p {
   background-color:aquamarine;
 }
 
-div.container p {
-  background-color:coral;
+.parent .child {
+  background-color:blue;
 }
 
 #main span {
