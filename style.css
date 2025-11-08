@@ -1,0 +1,39 @@
+span {
+  background-color: lightcoral;
+}
+
+.class-selector {
+  background-color: lightblue;
+}
+
+#unique-element {
+  background-color: lightgreen;
+}
+
+[title="mytitle"] {
+  background-color: orchid;
+}
+
+div span {
+  background-color: palevioletred;
+}
+
+ul > li {
+  background-color: pink;
+}
+
+b + p {
+  background-color:aquamarine;
+}
+
+div.container p {
+  background-color:coral;
+}
+
+#main span {
+  background-color:darkcyan;
+}
+
+#example .paragraph {
+  background-color:gold;
+}
